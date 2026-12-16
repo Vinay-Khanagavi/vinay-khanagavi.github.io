@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.bab2276d.css",
-    "main.js": "/static/js/main.7f3a4d49.js",
+    "main.js": "/static/js/main.cc8dfb17.js",
     "static/js/27.778e8991.chunk.js": "/static/js/27.778e8991.chunk.js",
     "static/media/learnbuddy.mp4": "/static/media/learnbuddy.90a88d90221ffb75bc37.mp4",
     "static/media/cyberfit.mp4": "/static/media/cyberfit.1fe6488d39b656828ef2.mp4",
@@ -21,7 +21,7 @@
     "static/media/me9.webp": "/static/media/me9.f6d072c1e05f08b324b0.webp",
     "static/media/EdgeDetection.png": "/static/media/EdgeDetection.6edfc2e79ae575c82a4c.png",
     "static/media/HeroGradient.webm": "/static/media/HeroGradient.3487be3c5acda2ba0495.webm",
-    "static/media/resume.pdf": "/static/media/resume.7cd46d78c04054fb17af.pdf",
+    "static/media/resume.pdf": "/static/media/resume.e4121327011572dbb0f6.pdf",
     "static/media/simp.png": "/static/media/simp.a584004e1d47b1a62f34.png",
     "static/media/cutit.png": "/static/media/cutit.2af0ec585a03bb5539ca.png",
     "static/media/chartgenie_poster.png": "/static/media/chartgenie_poster.20cab135e34400f5968a.png",
@@ -48,6 +48,6 @@
   },
   "entrypoints": [
     "static/css/main.bab2276d.css",
-    "static/js/main.7f3a4d49.js"
+    "static/js/main.cc8dfb17.js"
   ]
 }
